@@ -1,0 +1,181 @@
+Product_ID,Product_Title,Category,Brand,Listed_Price,Discount,Customer_Rating,Review_Count,Estimated_Units_Sold,Estimated_Revenue,Availability,Scraped_Date
+PRD-1001,Dell Laptop Pro 21,Laptops,Dell,"$1,947.71",12%,4.4/5,"1,062",2924,5011691.56,Out of Stock,2026-10-18
+PRD-1002,LG Monitor Pro 63,Monitors,LG,$212.65,12%,4.3/5,971,2484,464835.89,In Stock,2026-10-18
+PRD-1003,Asus Monitor Pro 29,Monitors,Asus,$401.42,0%,4.3/5,429,926,371714.92,In Stock,2026-08-11
+PRD-1004,Sony Audi Pro 68,Audio,Sony,$82.56,5%,4.0/5,739+,1446,113412.67,Out of Stock,2026-06-12
+PRD-1005,HP Laptop Pro 34,Laptops,HP,$787.90,15%,4.5/5,288,1029,689136.73,In Stock,2026-10-26
+PRD-1006,Apple Laptop Pro 91,Laptops,Apple,"$2,002.87",5%,4.8/5,240,560,1065526.84,In Stock,2026-09-25
+PRD-1007,Google Smartphone Pro 78,Smartphones,Google,$677.55,15%,4.0/5,134,384,221152.32,In Stock,2026-07-14
+PRD-1008,OnePlus Smartphone Pro 14,Smartphones,OnePlus,$704.61,12%,3.9/5,28+,222,137652.61,In Stock,2026-07-29
+PRD-1009,Samsung Monitor Pro 28,Monitors,Samsung,$240.30,20%,,932,3028,582102.72,In Stock,2026-09-26
+PRD-1010,Apple Smartphone Pro 38,Smartphones,Apple,"$1,113.64",15%,4.2/5,279,863,816910.62,In Stock,2026-09-01
+PRD-1011,Fitbit Smartwatche Pro 86,Smartwatches,Fitbit,$172.64,0%,4.4/5,488,823,142082.72,In Stock,2026-09-17
+PRD-1012,BenQ Monitor Pro 97,Monitors,BenQ,$642.88,30%,3.1/5,242+,1073,482867.17,In Stock,2026-06-03
+PRD-1013,Samsung Smartwatche Pro 74,Smartwatches,Samsung,$639.56,20%,4.6/5,840,2102,1075484.1,In Stock,2026-08-07
+PRD-1014,Apple Smartwatche Pro 30,Smartwatches,Apple,$709.79,15%,4.5/5,350,795,479640.59,Out of Stock,2026-09-04
+PRD-1015,Apple Smartwatche Pro 40,Smartwatches,Apple,$522.67,30%,5.0/5,798,2739,1002115.19,In Stock,2026-08-18
+PRD-1016,Xiaomi Smartphone Pro 26,Smartphones,Xiaomi,"$1,339.64",5%,4.2/5,64+,262,333436.4,In Stock,2026-10-15
+PRD-1017,Asus Monitor Pro 49,Monitors,Asus,$757.20,25%,5.0/5,577,1892,1074466.8,Low Stock,2026-07-22
+PRD-1018,JBL Audi Pro 80,Audio,JBL,$409.34,30%,,767,1900,544422.2,In Stock,2026-10-29
+PRD-1019,Garmin Smartwatche Pro 75,Smartwatches,Garmin,$114.95,0%,4.4/5,"1,214",3578,411291.1,In Stock,2026-06-19
+PRD-1020,JBL Audi Pro 70,Audio,JBL,$131.77,10%,4.1/5,12+,149,17670.36,Low Stock,2026-08-02
+PRD-1021,Samsung Smartphone Pro 96,Smartphones,Samsung,$388.47,25%,4.0/5,768,2569,748484.57,In Stock,2026-06-14
+PRD-1022,HP Laptop Pro 33,Laptops,HP,"$1,924.37",5%,4.3/5,775,1770,3235828.15,In Stock,2026-09-17
+PRD-1023,Dell Monitor Pro 93,Monitors,Dell,$854.61,5%,3.4/5,626,1556,1263284.5,Out of Stock,2026-06-13
+PRD-1024,Dell Laptop Pro 17,Laptops,Dell,"$2,271.14",12%,4.5/5,909+,1766,3529533.25,In Stock,2026-09-11
+PRD-1025,LG Monitor Pro 94,Monitors,LG,$938.83,15%,5.0/5,501,1138,908130.26,Low Stock,2026-10-21
+PRD-1026,Apple Smartphone Pro 16,Smartphones,Apple,$612.02,0%,3.8/5,336,922,564282.44,Out of Stock,2026-06-15
+PRD-1027,Asus Monitor Pro 86,Monitors,Asus,$888.73,10%,,800,2465,1971647.51,In Stock,2026-06-18
+PRD-1028,OnePlus Smartphone Pro 82,Smartphones,OnePlus,$414.15,12%,4.1/5,520+,948,345500.5,Out of Stock,2026-10-28
+PRD-1029,Sennheiser Audi Pro 68,Audio,Sennheiser,$127.72,20%,4.3/5,874,2520,257483.52,In Stock,2026-08-16
+PRD-1030,Dell Laptop Pro 18,Laptops,Dell,"$1,452.00",5%,4.5/5,716,1404,1936677.6,In Stock,2026-08-29
+PRD-1031,Sennheiser Audi Pro 95,Audio,Sennheiser,$108.89,15%,3.2/5,12,210,19436.87,Out of Stock,2026-06-03
+PRD-1032,Sony Audi Pro 44,Audio,Sony,$425.27,10%,4.2/5,"1,161+",3296,1261520.93,In Stock,2026-07-10
+PRD-1033,Garmin Smartwatche Pro 16,Smartwatches,Garmin,$604.43,12%,3.9/5,15,178,94677.92,In Stock,2026-08-04
+PRD-1034,Samsung Monitor Pro 80,Monitors,Samsung,$223.51,20%,4.3/5,198,610,109072.88,Low Stock,2026-09-22
+PRD-1035,Apple Smartwatche Pro 65,Smartwatches,Apple,$187.08,10%,3.4/5,281,808,136044.58,In Stock,2026-07-08
+PRD-1036,Lenovo Laptop Pro 55,Laptops,Lenovo,"$1,288.14",0%,,515+,952,1226309.28,Out of Stock,2026-06-27
+PRD-1037,Asus Monitor Pro 13,Monitors,Asus,$759.60,12%,5.0/5,144,555,370988.64,In Stock,2026-09-14
+PRD-1038,JBL Audi Pro 70,Audio,JBL,$369.91,12%,4.2/5,"1,065",1842,599609.31,In Stock,2026-06-10
+PRD-1039,OnePlus Smartphone Pro 18,Smartphones,OnePlus,$671.27,12%,4.4/5,"1,017",2297,1356878.33,In Stock,2026-08-11
+PRD-1040,Anker Audi Pro 84,Audio,Anker,$206.87,20%,4.5/5,578+,2058,340590.77,In Stock,2026-07-16
+PRD-1041,Dell Laptop Pro 24,Laptops,Dell,"$1,694.00",20%,4.2/5,335,1074,1455484.8,Low Stock,2026-10-09
+PRD-1042,Garmin Smartwatche Pro 56,Smartwatches,Garmin,$285.50,25%,5.0/5,726,2020,432532.5,Low Stock,2026-07-21
+PRD-1043,Lenovo Laptop Pro 51,Laptops,Lenovo,"$1,740.52",5%,4.2/5,343,731,1208704.11,Low Stock,2026-09-13
+PRD-1044,Anker Audi Pro 88,Audio,Anker,$96.55,25%,4.0/5,304+,1134,82115.77,Out of Stock,2026-07-15
+PRD-1045,JBL Audi Pro 69,Audio,JBL,$266.91,0%,,739,2079,554905.89,Low Stock,2026-08-22
+PRD-1046,Dell Monitor Pro 21,Monitors,Dell,$578.49,10%,4.1/5,365,1067,555523.95,In Stock,2026-08-25
+PRD-1047,Bose Audi Pro 68,Audio,Bose,$371.66,10%,4.6/5,680,1653,552918.58,Low Stock,2026-06-19
+PRD-1048,Garmin Smartwatche Pro 23,Smartwatches,Garmin,$604.94,25%,3.9/5,529+,1665,755418.83,Low Stock,2026-06-02
+PRD-1049,Apple Smartphone Pro 27,Smartphones,Apple,"$1,179.80",30%,4.6/5,713,2446,2020053.56,Low Stock,2026-09-25
+PRD-1050,Amazfit Smartwatche Pro 67,Smartwatches,Amazfit,$520.27,30%,3.7/5,195,810,294993.09,In Stock,2026-10-19
+PRD-1051,BenQ Monitor Pro 90,Monitors,BenQ,$386.99,12%,4.4/5,421,1322,450208.69,In Stock,2026-10-03
+PRD-1052,JBL Audi Pro 27,Audio,JBL,$76.38,15%,4.3/5,846+,2724,176850.25,In Stock,2026-06-21
+PRD-1053,OnePlus Smartphone Pro 17,Smartphones,OnePlus,"$1,056.53",12%,4.7/5,778,1993,1852984.58,In Stock,2026-09-15
+PRD-1054,BenQ Monitor Pro 55,Monitors,BenQ,$877.68,0%,,292,608,533629.44,In Stock,2026-06-02
+PRD-1055,BenQ Monitor Pro 53,Monitors,BenQ,$599.05,12%,3.9/5,538,1367,720633.19,Low Stock,2026-09-08
+PRD-1056,OnePlus Smartphone Pro 92,Smartphones,OnePlus,"$1,308.97",0%,4.8/5,477+,1237,1619195.89,Low Stock,2026-06-22
+PRD-1057,OnePlus Smartphone Pro 45,Smartphones,OnePlus,$483.35,15%,4.0/5,672,1516,622844.81,Low Stock,2026-09-06
+PRD-1058,Sony Audi Pro 13,Audio,Sony,$235.47,0%,4.7/5,665,1709,402418.23,In Stock,2026-06-11
+PRD-1059,Samsung Smartphone Pro 69,Smartphones,Samsung,$975.27,12%,4.7/5,962,2467,2117272.16,In Stock,2026-07-26
+PRD-1060,Bose Audi Pro 13,Audio,Bose,$290.39,5%,4.3/5,429+,900,248283.45,In Stock,2026-10-27
+PRD-1061,Fitbit Smartwatche Pro 99,Smartwatches,Fitbit,$383.29,12%,4.9/5,899,2417,815242.5,In Stock,2026-06-27
+PRD-1062,Apple Smartwatche Pro 92,Smartwatches,Apple,$658.60,0%,4.0/5,782,1616,1064297.6,In Stock,2026-10-08
+PRD-1063,HP Laptop Pro 29,Laptops,HP,"$5,013.79",5%,,629,1950,9288045.97,Low Stock,2026-09-26
+PRD-1064,Xiaomi Smartphone Pro 65,Smartphones,Xiaomi,"$1,360.37",15%,3.5/5,31+,266,307579.66,Out of Stock,2026-09-28
+PRD-1065,Sennheiser Audi Pro 88,Audio,Sennheiser,$389.94,5%,4.2/5,877,2472,915735.1,Low Stock,2026-10-24
+PRD-1066,Sony Audi Pro 45,Audio,Sony,$245.19,20%,4.4/5,787,2472,484887.74,Out of Stock,2026-08-27
+PRD-1067,Anker Audi Pro 98,Audio,Anker,$49.11,12%,4.9/5,930,2263,97799.62,Low Stock,2026-08-01
+PRD-1068,BenQ Monitor Pro 57,Monitors,BenQ,$792.63,5%,4.1/5,832+,1589,1196514.62,Low Stock,2026-10-27
+PRD-1069,Amazfit Smartwatche Pro 25,Smartwatches,Amazfit,$346.85,20%,4.0/5,787,1776,492804.48,In Stock,2026-07-30
+PRD-1070,Sony Audi Pro 77,Audio,Sony,$345.87,10%,4.5/5,"1,058",2127,662098.94,Out of Stock,2026-10-29
+PRD-1071,Sony Audi Pro 26,Audio,Sony,$382.21,15%,4.3/5,768,1274,413895.21,In Stock,2026-10-15
+PRD-1072,Dell Laptop Pro 83,Laptops,Dell,"$1,618.38",10%,,147+,352,512702.78,In Stock,2026-06-04
+PRD-1073,BenQ Monitor Pro 18,Monitors,BenQ,$524.76,10%,4.6/5,602,1896,895450.46,Low Stock,2026-06-30
+PRD-1074,LG Monitor Pro 41,Monitors,LG,$628.54,0%,4.7/5,"1,082",3363,2113780.02,In Stock,2026-06-22
+PRD-1075,Fitbit Smartwatche Pro 85,Smartwatches,Fitbit,$527.75,12%,4.3/5,323,1124,522008.08,Low Stock,2026-08-16
+PRD-1076,Anker Audi Pro 30,Audio,Anker,$296.52,5%,4.5/5,568+,1070,301412.58,In Stock,2026-06-21
+PRD-1077,Xiaomi Smartphone Pro 39,Smartphones,Xiaomi,$364.00,0%,3.7/5,718,1612,586768.0,In Stock,2026-06-09
+PRD-1078,JBL Audi Pro 64,Audio,JBL,$73.83,12%,5.0/5,493,1388,90178.92,In Stock,2026-07-21
+PRD-1079,Garmin Smartwatche Pro 86,Smartwatches,Garmin,$556.22,15%,4.3/5,498,1025,484606.68,Out of Stock,2026-08-18
+PRD-1080,JBL Audi Pro 66,Audio,JBL,$95.36,15%,3.9/5,12+,207,16778.59,In Stock,2026-10-05
+PRD-1081,Apple Smartwatche Pro 85,Smartwatches,Apple,$722.81,20%,,537,1213,701414.82,In Stock,2026-10-26
+PRD-1082,Anker Audi Pro 84,Audio,Anker,$61.29,10%,3.6/5,542,1772,97745.29,Low Stock,2026-07-17
+PRD-1083,LG Monitor Pro 62,Monitors,LG,$547.21,25%,3.9/5,883,2899,1189771.34,Low Stock,2026-08-24
+PRD-1084,JBL Audi Pro 75,Audio,JBL,$374.49,0%,3.9/5,590+,1169,437778.81,In Stock,2026-09-12
+PRD-1085,Fitbit Smartwatche Pro 16,Smartwatches,Fitbit,$394.73,12%,3.6/5,422,1113,386614.35,In Stock,2026-09-22
+PRD-1086,Anker Audi Pro 30,Audio,Anker,$98.06,15%,3.6/5,632,1202,100187.9,In Stock,2026-08-01
+PRD-1087,Apple Smartwatche Pro 92,Smartwatches,Apple,$490.50,5%,4.4/5,"1,142",1892,881624.7,In Stock,2026-07-01
+PRD-1088,Samsung Monitor Pro 80,Monitors,Samsung,$576.74,15%,3.8/5,666+,1678,822604.26,In Stock,2026-09-25
+PRD-1089,Dell Monitor Pro 53,Monitors,Dell,$890.62,10%,4.5/5,460,1418,1136609.24,Out of Stock,2026-09-15
+PRD-1090,Sony Audi Pro 67,Audio,Sony,$159.55,15%,,333,1041,141177.82,Out of Stock,2026-07-09
+PRD-1091,Samsung Monitor Pro 83,Monitors,Samsung,$442.65,25%,3.9/5,590,1326,440215.42,Low Stock,2026-08-01
+PRD-1092,OnePlus Smartphone Pro 73,Smartphones,OnePlus,$328.84,30%,4.0/5,48+,460,105886.48,In Stock,2026-07-09
+PRD-1093,Xiaomi Smartphone Pro 68,Smartphones,Xiaomi,"$1,360.23",20%,4.9/5,285,864,940190.98,In Stock,2026-10-13
+PRD-1094,OnePlus Smartphone Pro 93,Smartphones,OnePlus,"$1,254.57",10%,4.9/5,923,1852,2091117.28,In Stock,2026-09-10
+PRD-1095,Anker Audi Pro 14,Audio,Anker,$198.90,20%,3.6/5,49,351,55851.12,Out of Stock,2026-10-17
+PRD-1096,Apple Laptop Pro 91,Laptops,Apple,"$1,754.53",15%,5.0/5,712+,1732,2583019.07,In Stock,2026-06-26
+PRD-1097,Dell Monitor Pro 65,Monitors,Dell,$717.44,0%,5.0/5,862,1661,1191667.84,In Stock,2026-09-04
+PRD-1098,Xiaomi Smartphone Pro 73,Smartphones,Xiaomi,$741.09,10%,4.3/5,693,2176,1451350.66,Out of Stock,2026-08-01
+PRD-1099,Apple Smartphone Pro 46,Smartphones,Apple,$796.03,15%,,572,1906,1289648.2,Out of Stock,2026-09-28
+PRD-1100,Samsung Smartphone Pro 68,Smartphones,Samsung,$774.30,20%,4.6/5,629+,2209,1368342.96,In Stock,2026-08-04
+PRD-1101,OnePlus Smartphone Pro 12,Smartphones,OnePlus,"$1,234.88",5%,4.3/5,957,2389,2802621.9,Low Stock,2026-08-15
+PRD-1102,Sony Audi Pro 39,Audio,Sony,$274.20,0%,4.9/5,455,1319,361669.8,Out of Stock,2026-08-13
+PRD-1103,Bose Audi Pro 90,Audio,Bose,$302.83,15%,3.9/5,119,487,125356.48,In Stock,2026-07-06
+PRD-1104,Lenovo Laptop Pro 51,Laptops,Lenovo,"$2,030.07",0%,3.6/5,250+,390,791727.3,Low Stock,2026-08-15
+PRD-1105,Apple Smartphone Pro 71,Smartphones,Apple,$427.89,20%,3.3/5,294,1091,373462.39,In Stock,2026-08-05
+PRD-1106,Sony Audi Pro 81,Audio,Sony,$234.67,5%,5.0/5,"1,284",3845,857190.84,In Stock,2026-09-10
+PRD-1107,HP Laptop Pro 58,Laptops,HP,$674.36,5%,3.6/5,585,1586,1016058.21,In Stock,2026-10-28
+PRD-1108,Apple Laptop Pro 99,Laptops,Apple,"$1,475.08",20%,,529+,1040,1227266.56,In Stock,2026-09-27
+PRD-1109,LG Monitor Pro 27,Monitors,LG,$296.23,0%,4.1/5,865,1362,403465.26,Low Stock,2026-10-16
+PRD-1110,Samsung Monitor Pro 72,Monitors,Samsung,$699.57,25%,3.6/5,232,994,521529.43,Out of Stock,2026-06-26
+PRD-1111,Samsung Monitor Pro 22,Monitors,Samsung,$214.86,20%,4.3/5,891,1866,320743.01,In Stock,2026-09-01
+PRD-1112,Samsung Smartwatche Pro 21,Smartwatches,Samsung,$151.72,15%,4.3/5,726+,2304,297128.45,In Stock,2026-09-25
+PRD-1113,Apple Smartwatche Pro 80,Smartwatches,Apple,$144.85,20%,4.3/5,739,2025,234657.0,In Stock,2026-06-18
+PRD-1114,Garmin Smartwatche Pro 45,Smartwatches,Garmin,$670.19,12%,4.1/5,697,2249,1326386.43,In Stock,2026-06-01
+PRD-1115,Xiaomi Smartphone Pro 40,Smartphones,Xiaomi,$560.48,10%,4.9/5,"1,059",1853,934712.5,Out of Stock,2026-08-31
+PRD-1116,Sony Audi Pro 70,Audio,Sony,$115.57,0%,4.6/5,857+,1375,158908.75,Low Stock,2026-06-17
+PRD-1117,Anker Audi Pro 48,Audio,Anker,$285.43,30%,,379,920,183816.92,Low Stock,2026-10-12
+PRD-1118,Dell Laptop Pro 19,Laptops,Dell,"$2,397.53",25%,4.1/5,617,1954,3513580.21,In Stock,2026-09-22
+PRD-1119,Anker Audi Pro 58,Audio,Anker,$105.08,10%,4.2/5,967,2428,229620.82,Out of Stock,2026-08-23
+PRD-1120,Samsung Smartwatche Pro 37,Smartwatches,Samsung,$422.61,25%,4.8/5,938+,3053,967671.25,Low Stock,2026-10-20
+PRD-1121,Dell Monitor Pro 95,Monitors,Dell,"$1,210.80",30%,3.7/5,755,1841,1560357.96,In Stock,2026-08-20
+PRD-1122,Bose Audi Pro 57,Audio,Bose,$323.16,30%,5.0/5,936,1827,413289.32,In Stock,2026-06-25
+PRD-1123,Apple Smartwatche Pro 16,Smartwatches,Apple,$514.07,20%,4.0/5,287,1093,449502.81,In Stock,2026-09-17
+PRD-1124,Samsung Smartwatche Pro 81,Smartwatches,Samsung,$352.28,12%,4.5/5,895+,2761,855927.67,In Stock,2026-08-29
+PRD-1125,Lenovo Laptop Pro 13,Laptops,Lenovo,"$1,654.68",25%,4.9/5,74,512,635397.12,Out of Stock,2026-10-21
+PRD-1126,Sony Audi Pro 82,Audio,Sony,$118.07,15%,,524,1084,108789.7,Low Stock,2026-07-07
+PRD-1127,Apple Laptop Pro 53,Laptops,Apple,"$1,946.70",0%,4.7/5,853,1771,3447605.7,In Stock,2026-09-25
+PRD-1128,Sennheiser Audi Pro 96,Audio,Sennheiser,$337.25,5%,4.4/5,503+,1447,463600.71,In Stock,2026-06-13
+PRD-1129,JBL Audi Pro 24,Audio,JBL,$313.09,30%,3.9/5,341,969,212368.95,In Stock,2026-10-10
+PRD-1130,LG Monitor Pro 10,Monitors,LG,$405.27,30%,3.9/5,481,1224,347235.34,In Stock,2026-06-15
+PRD-1131,Bose Audi Pro 32,Audio,Bose,$355.78,15%,4.2/5,713,1816,549182.01,In Stock,2026-09-19
+PRD-1132,Asus Monitor Pro 68,Monitors,Asus,$724.79,20%,5.0/5,963+,1661,963100.95,In Stock,2026-06-05
+PRD-1133,Anker Audi Pro 51,Audio,Anker,$218.86,25%,4.1/5,276,743,121959.74,In Stock,2026-06-06
+PRD-1134,Fitbit Smartwatche Pro 61,Smartwatches,Fitbit,$683.27,20%,5.0/5,"1,004",2085,1139694.36,Out of Stock,2026-10-29
+PRD-1135,HP Laptop Pro 77,Laptops,HP,"$2,173.42",20%,,"1,090",1915,3329679.44,Out of Stock,2026-06-30
+PRD-1136,Google Smartphone Pro 93,Smartphones,Google,$672.88,10%,4.3/5,750+,1436,869630.11,In Stock,2026-07-10
+PRD-1137,OnePlus Smartphone Pro 90,Smartphones,OnePlus,$799.16,30%,3.9/5,12,390,218170.68,In Stock,2026-08-22
+PRD-1138,OnePlus Smartphone Pro 74,Smartphones,OnePlus,$356.41,30%,3.7/5,118,650,162166.55,In Stock,2026-08-30
+PRD-1139,JBL Audi Pro 88,Audio,JBL,$228.03,0%,4.0/5,709,1815,413874.45,Out of Stock,2026-06-24
+PRD-1140,Fitbit Smartwatche Pro 87,Smartwatches,Fitbit,$428.81,0%,3.5/5,608+,1564,670658.84,Low Stock,2026-08-22
+PRD-1141,Garmin Smartwatche Pro 74,Smartwatches,Garmin,$769.87,30%,5.0/5,"1,083",2545,1371523.41,In Stock,2026-06-22
+PRD-1142,Apple Laptop Pro 59,Laptops,Apple,"$1,888.34",30%,3.6/5,410,1202,1588849.28,Low Stock,2026-08-12
+PRD-1143,Anker Audi Pro 42,Audio,Anker,$66.21,20%,4.4/5,662,1975,104611.8,Out of Stock,2026-08-12
+PRD-1144,Google Smartphone Pro 26,Smartphones,Google,$371.20,10%,,527+,1480,494438.4,Out of Stock,2026-09-09
+PRD-1145,Lenovo Laptop Pro 21,Laptops,Lenovo,"$1,628.11",20%,4.5/5,245,948,1234758.62,Low Stock,2026-10-13
+PRD-1146,Samsung Smartwatche Pro 34,Smartwatches,Samsung,$122.56,15%,4.4/5,788,2627,273670.35,In Stock,2026-10-03
+PRD-1147,Apple Smartphone Pro 14,Smartphones,Apple,$366.35,5%,3.7/5,469,1340,466363.55,In Stock,2026-10-13
+PRD-1148,Garmin Smartwatche Pro 66,Smartwatches,Garmin,$521.50,10%,4.7/5,"1,116+",3231,1516469.85,In Stock,2026-07-13
+PRD-1149,Samsung Monitor Pro 39,Monitors,Samsung,$704.04,12%,4.9/5,628,1873,1160426.89,Out of Stock,2026-09-23
+PRD-1150,Google Smartphone Pro 66,Smartphones,Google,"$1,360.50",30%,4.5/5,525,1735,1652327.25,Low Stock,2026-10-25
+PRD-1151,JBL Audi Pro 42,Audio,JBL,$248.68,25%,5.0/5,611,2036,379734.36,In Stock,2026-07-06
+PRD-1152,Samsung Monitor Pro 30,Monitors,Samsung,$611.45,5%,4.1/5,230+,433,251519.96,In Stock,2026-06-22
+PRD-1153,Asus Monitor Pro 13,Monitors,Asus,$301.98,25%,,"1,055",3327,753515.6,Low Stock,2026-08-29
+PRD-1154,HP Laptop Pro 22,Laptops,HP,"$1,528.51",12%,4.1/5,633,1286,1729784.2,In Stock,2026-08-21
+PRD-1155,Apple Smartphone Pro 88,Smartphones,Apple,$322.86,30%,4.2/5,431,1510,341263.02,In Stock,2026-09-23
+PRD-1156,Dell Laptop Pro 46,Laptops,Dell,"$1,097.87",10%,3.6/5,331+,897,886310.45,In Stock,2026-06-29
+PRD-1157,Sony Audi Pro 86,Audio,Sony,$64.34,25%,3.8/5,204,608,29339.04,Out of Stock,2026-10-06
+PRD-1158,Asus Laptop Pro 63,Laptops,Asus,"$1,656.33",10%,4.2/5,591,1322,1970701.43,In Stock,2026-10-25
+PRD-1159,Asus Laptop Pro 80,Laptops,Asus,"$2,355.65",5%,4.8/5,582,1698,3799899.01,In Stock,2026-10-08
+PRD-1160,BenQ Monitor Pro 54,Monitors,BenQ,$223.09,25%,4.6/5,622+,1188,198773.19,In Stock,2026-06-18
+PRD-1161,Asus Laptop Pro 97,Laptops,Asus,"$1,936.58",20%,4.5/5,824,1895,2935855.28,Low Stock,2026-07-15
+PRD-1162,Dell Monitor Pro 15,Monitors,Dell,$806.74,5%,,12,77,59013.03,In Stock,2026-07-22
+PRD-1163,Lenovo Laptop Pro 46,Laptops,Lenovo,"$2,283.40",25%,4.8/5,660,1524,2609926.2,In Stock,2026-07-19
+PRD-1164,Lenovo Laptop Pro 53,Laptops,Lenovo,"$1,128.13",20%,3.8/5,613+,1583,1428663.83,In Stock,2026-09-07
+PRD-1165,BenQ Monitor Pro 79,Monitors,BenQ,$469.18,15%,4.5/5,201,489,195014.67,In Stock,2026-07-17
+PRD-1166,Sony Audi Pro 54,Audio,Sony,$77.43,15%,4.0/5,896,2121,139594.68,Low Stock,2026-09-22
+PRD-1167,Lenovo Laptop Pro 95,Laptops,Lenovo,"$1,725.99",25%,4.1/5,"1,332",4437,5743663.22,Low Stock,2026-06-20
+PRD-1168,Anker Audi Pro 14,Audio,Anker,$369.44,10%,4.5/5,584+,1576,524013.7,In Stock,2026-09-21
+PRD-1169,Apple Laptop Pro 96,Laptops,Apple,"$2,012.40",20%,3.5/5,971,1656,2666027.52,Low Stock,2026-07-10
+PRD-1170,Sennheiser Audi Pro 41,Audio,Sennheiser,$224.80,5%,3.8/5,349,798,170420.88,In Stock,2026-08-11
+PRD-1171,Apple Laptop Pro 37,Laptops,Apple,"$1,523.33",25%,,539,1806,2063350.48,Out of Stock,2026-09-23
+PRD-1172,JBL Audi Pro 21,Audio,JBL,$126.07,10%,4.5/5,384+,1278,145005.71,In Stock,2026-09-22
+PRD-1173,Sony Audi Pro 56,Audio,Sony,$267.75,15%,4.9/5,357,1137,258766.99,Out of Stock,2026-07-15
+PRD-1174,Samsung Smartphone Pro 57,Smartphones,Samsung,"$1,382.36",10%,4.3/5,919,2003,2491980.37,Low Stock,2026-10-25
+PRD-1175,Garmin Smartwatche Pro 77,Smartwatches,Garmin,$531.63,5%,4.7/5,779,2155,1088379.52,Low Stock,2026-10-01
+PRD-1176,Asus Monitor Pro 26,Monitors,Asus,$246.05,20%,3.9/5,283+,982,193296.88,Out of Stock,2026-08-28
+PRD-1177,Garmin Smartwatche Pro 76,Smartwatches,Garmin,$639.00,10%,3.3/5,666,1118,642961.8,In Stock,2026-07-02
+PRD-1006,Apple Laptop Pro 91,Laptops,Apple,"$2,002.87",5%,4.8/5,240,560,1065526.84,In Stock,2026-09-25
+PRD-1023,Dell Monitor Pro 93,Monitors,Dell,$854.61,5%,3.4/5,626,1556,1263284.5,Out of Stock,2026-06-13
+PRD-1049,Apple Smartphone Pro 27,Smartphones,Apple,"$1,179.80",30%,4.6/5,713,2446,2020053.56,Low Stock,2026-09-25

@@ -1,0 +1,217 @@
+Month,Region,Plan_Tier,Acquisition_Channel,MRR_USD,ARR_USD,New_Customers,Churn_Rate_Pct,CAC_USD,NPS_Score
+2025-01-01,North America,Enterprise,Partner Referral,62344.96,748139.52,20,1.46,1390.66,54
+2025-01-01,North America,Growth,Partner Referral,32919.54,395034.48,65,0.87,461.44,52
+2025-01-01,North America,Starter,Organic Search,13413.61,160963.32,106,1.76,184.52,46
+2025-01-01,Europe,Enterprise,Direct Sales,55854.9,670258.8,25,0.8,956.89,50
+2025-01-01,Europe,Growth,Paid Ads,21826.71,261920.52,63,1.24,558.21,51
+2025-01-01,Europe,Starter,Partner Referral,10939.99,131279.88,82,2.49,195.54,45
+2025-01-01,Asia Pacific,Enterprise,Direct Sales,46074.02,552888.24,21,1.07,402.46,52
+2025-01-01,Asia Pacific,Growth,Partner Referral,19284.05,231408.6,42,0.84,482.35,61
+2025-01-01,Asia Pacific,Starter,Direct Sales,9731.06,116772.72,120,2.31,146.7,51
+2025-01-01,Latin America,Enterprise,Partner Referral,30144.23,361730.76,12,1.17,429.4,64
+2025-01-01,Latin America,Growth,Partner Referral,16234.13,194809.56,45,0.8,1339.61,70
+2025-01-01,Latin America,Starter,Paid Ads,6990.8,83889.6,80,2.19,259.27,57
+2025-01-31,North America,Enterprise,Organic Search,67854.31,814251.72,24,2.15,891.15,56
+2025-01-31,North America,Growth,Paid Ads,28752.8,345033.6,61,1.64,1317.04,58
+2025-01-31,North America,Starter,Partner Referral,12668.29,152019.48,93,2.27,127.61,55
+2025-01-31,Europe,Enterprise,Partner Referral,59188.86,710266.32,22,0.8,539.96,66
+2025-01-31,Europe,Growth,Direct Sales,22473.3,269679.6,52,1.23,1437.67,51
+2025-01-31,Europe,Starter,Partner Referral,9864.91,118378.92,78,1.28,180.41,74
+2025-01-31,Asia Pacific,Enterprise,Organic Search,51004.67,612056.04,17,0.8,371.19,59
+2025-01-31,Asia Pacific,Growth,Organic Search,23136.2,277634.4,62,0.97,1329.24,58
+2025-01-31,Asia Pacific,Starter,Partner Referral,9020.89,108250.68,98,2.74,213.08,71
+2025-01-31,Latin America,Enterprise,Paid Ads,33496.18,401954.16,13,0.8,956.1,59
+2025-01-31,Latin America,Growth,Direct Sales,16237.08,194844.96,34,0.8,979.58,40
+2025-01-31,Latin America,Starter,Organic Search,6634.93,79619.16,59,1.5,184.13,38
+2025-03-02,North America,Enterprise,Paid Ads,74102.94,889235.28,31,1.47,1020.3,66
+2025-03-02,North America,Growth,Direct Sales,29069.56,348834.72,74,2.15,444.18,57
+2025-03-02,North America,Starter,Paid Ads,13633.25,163599.0,133,1.87,170.33,57
+2025-03-02,Europe,Enterprise,Partner Referral,62676.93,752123.16,28,1.4,554.3,58
+2025-03-02,Europe,Growth,Partner Referral,29598.07,355176.84,67,0.8,839.42,74
+2025-03-02,Europe,Starter,Partner Referral,11424.5,137094.0,128,2.51,224.66,42
+2025-03-02,Asia Pacific,Enterprise,Partner Referral,50688.18,608258.16,17,1.21,574.1,68
+2025-03-02,Asia Pacific,Growth,Partner Referral,24199.34,290392.08,62,1.03,862.18,50
+2025-03-02,Asia Pacific,Starter,Partner Referral,9196.44,110357.28,98,1.28,151.02,53
+2025-03-02,Latin America,Enterprise,Partner Referral,37769.47,453233.64,17,1.12,1126.98,64
+2025-03-02,Latin America,Growth,Partner Referral,17185.3,206223.6,43,1.2,1255.59,52
+2025-03-02,Latin America,Starter,Organic Search,7436.92,89243.04,84,2.46,185.63,60
+2025-04-01,North America,Enterprise,Partner Referral,63471.76,761661.12,31,1.24,433.22,63
+2025-04-01,North America,Growth,Organic Search,34949.79,419397.48,62,1.21,941.9,57
+2025-04-01,North America,Starter,Partner Referral,13913.74,166964.88,177,2.43,115.9,45
+2025-04-01,Europe,Enterprise,Direct Sales,55942.65,671311.8,24,1.35,968.77,55
+2025-04-01,Europe,Growth,Paid Ads,29880.3,358563.6,56,1.38,1359.19,53
+2025-04-01,Europe,Starter,Direct Sales,12515.48,150185.76,105,2.09,132.1,37
+2025-04-01,Asia Pacific,Enterprise,Paid Ads,44105.34,529264.08,18,2.09,641.55,67
+2025-04-01,Asia Pacific,Growth,Partner Referral,25657.46,307889.52,47,0.88,1233.96,59
+2025-04-01,Asia Pacific,Starter,Partner Referral,9138.4,109660.8,91,2.09,212.59,58
+2025-04-01,Latin America,Enterprise,Paid Ads,35333.93,424007.16,16,1.56,1333.66,70
+2025-04-01,Latin America,Growth,Partner Referral,15972.55,191670.6,28,1.08,478.89,54
+2025-04-01,Latin America,Starter,Partner Referral,7665.7,91988.4,56,1.78,128.06,60
+2025-05-01,North America,Enterprise,Direct Sales,70282.12,843385.44,32,1.78,1102.83,55
+2025-05-01,North America,Growth,Partner Referral,35521.82,426261.84,80,1.53,1363.11,66
+2025-05-01,North America,Starter,Organic Search,15426.87,185122.44,170,2.46,119.75,48
+2025-05-01,Europe,Enterprise,Paid Ads,60100.92,721211.04,23,1.59,1113.19,55
+2025-05-01,Europe,Growth,Direct Sales,29603.83,355245.96,80,1.51,1088.79,44
+2025-05-01,Europe,Starter,Organic Search,12045.59,144547.08,125,1.52,100.2,70
+2025-05-01,Asia Pacific,Enterprise,Organic Search,53218.03,638616.36,17,0.97,451.35,67
+2025-05-01,Asia Pacific,Growth,Organic Search,25309.58,303714.96,58,1.55,382.87,51
+2025-05-01,Asia Pacific,Starter,Direct Sales,10369.32,124431.84,103,2.52,225.24,54
+2025-05-01,Latin America,Enterprise,Partner Referral,34732.78,416793.36,16,1.19,371.18,47
+2025-05-01,Latin America,Growth,Paid Ads,17245.07,206940.84,40,1.99,1434.34,60
+2025-05-01,Latin America,Starter,Paid Ads,6189.23,74270.76,60,2.18,256.1,39
+2025-05-31,North America,Enterprise,Direct Sales,73747.66,884971.92,36,0.8,746.57,65
+2025-05-31,North America,Growth,Organic Search,36668.55,440022.6,92,0.8,712.98,57
+2025-05-31,North America,Starter,Direct Sales,17079.82,204957.84,164,2.87,230.27,65
+2025-05-31,Europe,Enterprise,Organic Search,70079.5,840954.0,27,1.12,748.58,50
+2025-05-31,Europe,Growth,Direct Sales,26579.36,318952.32,56,1.05,1139.28,77
+2025-05-31,Europe,Starter,Organic Search,10772.81,129273.72,120,1.4,240.03,44
+2025-05-31,Asia Pacific,Enterprise,Direct Sales,49491.72,593900.64,15,1.73,1114.71,57
+2025-05-31,Asia Pacific,Growth,Direct Sales,22936.72,275240.64,39,0.8,1172.46,63
+2025-05-31,Asia Pacific,Starter,Partner Referral,9608.83,115305.96,126,2.19,183.7,70
+2025-05-31,Latin America,Enterprise,Partner Referral,34163.95,409967.4,16,1.68,787.32,54
+2025-05-31,Latin America,Growth,Paid Ads,14870.45,178445.4,43,1.84,1027.37,42
+2025-05-31,Latin America,Starter,Partner Referral,7378.46,88541.52,56,1.78,148.61,64
+2025-06-30,North America,Enterprise,Organic Search,82494.28,989931.36,31,1.12,927.86,63
+2025-06-30,North America,Growth,Paid Ads,39272.66,471271.92,80,1.01,1353.66,44
+2025-06-30,North America,Starter,Direct Sales,17447.54,209370.48,184,2.3,116.6,56
+2025-06-30,Europe,Enterprise,Partner Referral,71056.62,852679.44,34,1.74,535.24,62
+2025-06-30,Europe,Growth,Organic Search,28322.42,339869.04,69,1.35,1229.26,58
+2025-06-30,Europe,Starter,Organic Search,12573.94,150887.28,155,1.6,82.76,73
+2025-06-30,Asia Pacific,Enterprise,Organic Search,61951.93,743423.16,19,1.66,594.13,55
+2025-06-30,Asia Pacific,Growth,Partner Referral,24591.19,295094.28,48,1.06,846.86,64
+2025-06-30,Asia Pacific,Starter,Paid Ads,10362.71,124352.52,97,2.43,224.51,45
+2025-06-30,Latin America,Enterprise,Organic Search,40375.38,484504.56,14,1.3,371.66,64
+2025-06-30,Latin America,Growth,Partner Referral,18411.6,220939.2,31,0.8,1133.61,56
+2025-06-30,Latin America,Starter,Partner Referral,6780.22,81362.64,62,1.55,169.87,66
+2025-07-30,North America,Enterprise,Organic Search,75308.06,903696.72,36,1.76,874.37,52
+2025-07-30,North America,Growth,Direct Sales,39182.81,470193.72,83,1.52,527.97,64
+2025-07-30,North America,Starter,Direct Sales,16034.75,192417.0,196,2.76,88.73,56
+2025-07-30,Europe,Enterprise,Paid Ads,64067.91,768814.92,31,1.27,330.33,70
+2025-07-30,Europe,Growth,Paid Ads,29051.02,348612.24,71,0.92,866.02,49
+2025-07-30,Europe,Starter,Partner Referral,11310.23,135722.76,118,2.04,209.99,54
+2025-07-30,Asia Pacific,Enterprise,Direct Sales,49375.01,592500.12,23,0.87,1348.04,46
+2025-07-30,Asia Pacific,Growth,Partner Referral,28852.8,346233.6,67,1.23,605.23,68
+2025-07-30,Asia Pacific,Starter,Organic Search,10518.33,126219.96,101,1.81,181.7,60
+2025-07-30,Latin America,Enterprise,Direct Sales,36699.18,440390.16,17,2.28,1054.38,64
+2025-07-30,Latin America,Growth,Organic Search,15844.69,190136.28,34,1.07,330.68,57
+2025-07-30,Latin America,Starter,Direct Sales,6819.95,81839.4,83,1.88,255.92,48
+2025-08-29,North America,Enterprise,Paid Ads,91285.16,1095421.92,45,1.31,1102.29,74
+2025-08-29,North America,Growth,Direct Sales,35557.25,426687.0,102,1.07,933.62,52
+2025-08-29,North America,Starter,Paid Ads,14955.27,179463.24,183,2.37,105.95,52
+2025-08-29,Europe,Enterprise,Partner Referral,74990.79,899889.48,27,0.8,1279.87,55
+2025-08-29,Europe,Growth,Partner Referral,29897.89,358774.68,78,1.35,408.62,45
+2025-08-29,Europe,Starter,Paid Ads,11740.47,140885.64,116,2.29,218.42,46
+2025-08-29,Asia Pacific,Enterprise,Organic Search,65384.03,784608.36,23,0.8,829.12,49
+2025-08-29,Asia Pacific,Growth,Direct Sales,25622.2,307466.4,74,0.8,1066.56,65
+2025-08-29,Asia Pacific,Starter,Paid Ads,12338.42,148061.04,112,2.1,128.23,56
+2025-08-29,Latin America,Enterprise,Direct Sales,42014.67,504176.04,18,1.18,440.4,51
+2025-08-29,Latin America,Growth,Paid Ads,20378.31,244539.72,45,1.21,418.65,54
+2025-08-29,Latin America,Starter,Direct Sales,7765.01,93180.12,82,2.02,143.7,54
+2025-09-28,North America,Enterprise,Direct Sales,86898.52,1042782.24,40,1.24,787.61,56
+2025-09-28,North America,Growth,Paid Ads,41149.7,493796.4,98,1.5,908.85,56
+2025-09-28,North America,Starter,Partner Referral,15292.35,183508.2,136,2.07,110.1,58
+2025-09-28,Europe,Enterprise,Paid Ads,67577.8,810933.6,27,1.47,598.65,59
+2025-09-28,Europe,Growth,Partner Referral,32426.6,389119.2,62,1.47,1392.17,60
+2025-09-28,Europe,Starter,Organic Search,14902.95,178835.4,142,2.38,157.51,45
+2025-09-28,Asia Pacific,Enterprise,Paid Ads,56449.12,677389.44,24,1.05,520.73,50
+2025-09-28,Asia Pacific,Growth,Organic Search,30729.77,368757.24,62,1.04,970.74,50
+2025-09-28,Asia Pacific,Starter,Organic Search,11252.1,135025.2,101,2.19,247.77,45
+2025-09-28,Latin America,Enterprise,Paid Ads,41789.06,501468.72,17,0.99,1396.9,49
+2025-09-28,Latin America,Growth,Paid Ads,20897.58,250770.96,40,1.42,398.15,42
+2025-09-28,Latin America,Starter,Paid Ads,8444.16,101329.92,69,2.0,107.75,59
+2025-10-28,North America,Enterprise,Paid Ads,93495.19,1121942.28,28,1.66,772.91,55
+2025-10-28,North America,Growth,Direct Sales,40254.05,483048.6,108,0.8,926.7,73
+2025-10-28,North America,Starter,Paid Ads,15397.43,184769.16,135,1.98,190.28,49
+2025-10-28,Europe,Enterprise,Organic Search,79525.85,954310.2,29,1.25,431.43,54
+2025-10-28,Europe,Growth,Paid Ads,32515.24,390182.88,76,0.8,823.73,54
+2025-10-28,Europe,Starter,Paid Ads,13863.34,166360.08,156,2.02,259.59,49
+2025-10-28,Asia Pacific,Enterprise,Organic Search,54668.08,656016.96,21,1.39,1382.96,56
+2025-10-28,Asia Pacific,Growth,Direct Sales,26872.06,322464.72,56,1.3,713.58,48
+2025-10-28,Asia Pacific,Starter,Direct Sales,11892.81,142713.72,135,1.96,225.83,60
+2025-10-28,Latin America,Enterprise,Organic Search,36493.06,437916.72,13,1.75,1370.81,64
+2025-10-28,Latin America,Growth,Paid Ads,19240.65,230887.8,45,0.99,842.12,66
+2025-10-28,Latin America,Starter,Organic Search,8558.84,102706.08,72,1.88,212.73,47
+2025-11-27,North America,Enterprise,Direct Sales,87730.96,1052771.52,34,1.48,634.53,56
+2025-11-27,North America,Growth,Direct Sales,41595.3,499143.6,112,0.83,542.69,58
+2025-11-27,North America,Starter,Paid Ads,16486.92,197843.04,203,1.54,187.45,54
+2025-11-27,Europe,Enterprise,Partner Referral,74133.32,889599.84,27,1.51,1239.52,47
+2025-11-27,Europe,Growth,Direct Sales,36907.8,442893.6,90,1.04,589.59,52
+2025-11-27,Europe,Starter,Paid Ads,13131.25,157575.0,149,1.68,104.82,55
+2025-11-27,Asia Pacific,Enterprise,Organic Search,61294.89,735538.68,24,0.8,1371.69,55
+2025-11-27,Asia Pacific,Growth,Direct Sales,29099.6,349195.2,67,1.42,829.63,62
+2025-11-27,Asia Pacific,Starter,Paid Ads,13589.03,163068.36,175,1.84,149.11,55
+2025-11-27,Latin America,Enterprise,Direct Sales,41780.24,501362.88,16,1.09,509.0,50
+2025-11-27,Latin America,Growth,Paid Ads,21168.12,254017.44,41,1.48,646.2,57
+2025-11-27,Latin America,Starter,Partner Referral,8621.81,103461.72,102,1.62,183.09,56
+2025-12-27,North America,Enterprise,Paid Ads,97690.16,1172281.92,46,0.8,367.02,71
+2025-12-27,North America,Growth,Partner Referral,42235.81,506829.72,125,1.8,1169.02,64
+2025-12-27,North America,Starter,Direct Sales,19812.3,237747.6,149,2.04,95.66,69
+2025-12-27,Europe,Enterprise,Paid Ads,79609.62,955315.44,27,1.4,716.21,47
+2025-12-27,Europe,Growth,Partner Referral,30974.65,371695.8,57,1.27,387.07,62
+2025-12-27,Europe,Starter,Partner Referral,14805.8,177669.6,160,2.65,132.67,70
+2025-12-27,Asia Pacific,Enterprise,Paid Ads,71765.82,861189.84,29,1.8,473.22,46
+2025-12-27,Asia Pacific,Growth,Organic Search,32630.03,391560.36,96,1.34,1298.67,54
+2025-12-27,Asia Pacific,Starter,Organic Search,11484.93,137819.16,106,2.11,150.69,68
+2025-12-27,Latin America,Enterprise,Direct Sales,44731.2,536774.4,15,0.82,1036.0,64
+2025-12-27,Latin America,Growth,Paid Ads,19568.94,234827.28,51,0.92,833.81,43
+2025-12-27,Latin America,Starter,Paid Ads,8275.87,99310.44,61,2.2,211.57,40
+2026-01-26,North America,Enterprise,Paid Ads,96473.74,1157684.88,43,1.62,769.42,44
+2026-01-26,North America,Growth,Organic Search,46374.64,556495.68,107,1.06,938.46,64
+2026-01-26,North America,Starter,Direct Sales,18756.91,225082.92,190,1.76,88.71,65
+2026-01-26,Europe,Enterprise,Paid Ads,78433.39,941200.68,37,2.12,498.52,55
+2026-01-26,Europe,Growth,Partner Referral,30161.39,361936.68,88,1.38,469.06,68
+2026-01-26,Europe,Starter,Partner Referral,13656.69,163880.28,174,2.01,125.07,65
+2026-01-26,Asia Pacific,Enterprise,Organic Search,68406.16,820873.92,30,1.73,1140.37,58
+2026-01-26,Asia Pacific,Growth,Organic Search,29472.84,353674.08,52,1.43,408.07,59
+2026-01-26,Asia Pacific,Starter,Paid Ads,13038.18,156458.16,129,2.47,101.71,52
+2026-01-26,Latin America,Enterprise,Direct Sales,47156.36,565876.32,18,1.22,1230.73,61
+2026-01-26,Latin America,Growth,Organic Search,19532.09,234385.08,55,1.65,1171.07,66
+2026-01-26,Latin America,Starter,Organic Search,9209.19,110510.28,103,2.57,189.86,55
+2026-02-25,North America,Enterprise,Paid Ads,93720.32,1124643.84,42,1.04,785.23,55
+2026-02-25,North America,Growth,Paid Ads,47830.39,573964.68,85,1.74,986.22,63
+2026-02-25,North America,Starter,Organic Search,18104.75,217257.0,178,2.18,196.03,47
+2026-02-25,Europe,Enterprise,Partner Referral,78703.47,944441.64,33,0.8,1100.24,51
+2026-02-25,Europe,Growth,Organic Search,32780.38,393364.56,80,1.35,1050.17,64
+2026-02-25,Europe,Starter,Direct Sales,15337.69,184052.28,123,1.56,175.09,56
+2026-02-25,Asia Pacific,Enterprise,Partner Referral,75699.26,908391.12,38,1.74,962.27,67
+2026-02-25,Asia Pacific,Growth,Direct Sales,31095.93,373151.16,58,0.8,402.48,64
+2026-02-25,Asia Pacific,Starter,Partner Referral,11548.68,138584.16,99,2.96,151.64,40
+2026-02-25,Latin America,Enterprise,Organic Search,47423.56,569082.72,19,0.8,413.14,66
+2026-02-25,Latin America,Growth,Partner Referral,19772.88,237274.56,40,0.93,1233.11,58
+2026-02-25,Latin America,Starter,Paid Ads,8811.73,105740.76,97,2.41,91.9,41
+2026-03-27,North America,Enterprise,Paid Ads,103297.12,1239565.44,50,1.36,810.97,58
+2026-03-27,North America,Growth,Direct Sales,45948.09,551377.08,79,0.91,518.48,49
+2026-03-27,North America,Starter,Partner Referral,20331.18,243974.16,232,2.61,174.14,67
+2026-03-27,Europe,Enterprise,Direct Sales,72289.45,867473.4,23,1.26,1321.65,51
+2026-03-27,Europe,Growth,Direct Sales,34757.74,417092.88,77,0.89,1421.81,58
+2026-03-27,Europe,Starter,Organic Search,15681.9,188182.8,161,2.84,110.04,55
+2026-03-27,Asia Pacific,Enterprise,Direct Sales,64038.1,768457.2,20,0.8,578.1,54
+2026-03-27,Asia Pacific,Growth,Organic Search,27587.95,331055.4,77,1.22,752.77,66
+2026-03-27,Asia Pacific,Starter,Paid Ads,12399.56,148794.72,160,2.8,208.52,53
+2026-03-27,Latin America,Enterprise,Partner Referral,43434.03,521208.36,15,1.5,1253.38,52
+2026-03-27,Latin America,Growth,Direct Sales,19306.61,231679.32,49,1.47,902.82,58
+2026-03-27,Latin America,Starter,Partner Referral,10396.54,124758.48,80,1.78,232.07,56
+2026-04-26,North America,Enterprise,Organic Search,88505.53,1062066.36,35,0.97,1206.49,64
+2026-04-26,North America,Growth,Organic Search,45142.62,541711.44,110,0.8,540.83,60
+2026-04-26,North America,Starter,Direct Sales,17852.75,214233.0,227,2.59,194.47,52
+2026-04-26,Europe,Enterprise,Direct Sales,90752.23,1089026.76,26,0.8,1141.75,47
+2026-04-26,Europe,Growth,Organic Search,34226.75,410721.0,101,0.8,1418.99,69
+2026-04-26,Europe,Starter,Partner Referral,16940.34,203284.08,133,2.85,173.56,41
+2026-04-26,Asia Pacific,Enterprise,Paid Ads,69208.07,830496.84,32,0.8,1040.05,55
+2026-04-26,Asia Pacific,Growth,Partner Referral,28447.17,341366.04,68,0.8,587.55,68
+2026-04-26,Asia Pacific,Starter,Paid Ads,15143.38,181720.56,192,1.51,138.73,65
+2026-04-26,Latin America,Enterprise,Organic Search,44977.4,539728.8,13,1.4,980.72,70
+2026-04-26,Latin America,Growth,Organic Search,19643.82,235725.84,44,1.12,724.86,62
+2026-04-26,Latin America,Starter,Partner Referral,9355.44,112265.28,94,2.2,225.37,50
+2026-05-26,North America,Enterprise,Direct Sales,110368.92,1324427.04,49,1.94,690.41,58
+2026-05-26,North America,Growth,Organic Search,49159.06,589908.72,144,1.1,657.69,60
+2026-05-26,North America,Starter,Paid Ads,17591.76,211101.12,170,1.47,124.97,60
+2026-05-26,Europe,Enterprise,Organic Search,73983.53,887802.36,35,1.3,1202.48,59
+2026-05-26,Europe,Growth,Partner Referral,34199.74,410396.88,93,0.81,1048.49,68
+2026-05-26,Europe,Starter,Organic Search,18195.31,218343.72,141,2.37,196.28,52
+2026-05-26,Asia Pacific,Enterprise,Direct Sales,63706.12,764473.44,30,1.27,1384.78,53
+2026-05-26,Asia Pacific,Growth,Paid Ads,29860.9,358330.8,72,1.37,353.31,49
+2026-05-26,Asia Pacific,Starter,Direct Sales,12912.61,154951.32,111,2.22,239.02,58
+2026-05-26,Latin America,Enterprise,Paid Ads,50379.54,604554.48,21,0.92,1317.54,51
+2026-05-26,Latin America,Growth,Organic Search,19793.22,237518.64,40,1.37,1319.66,61
+2026-05-26,Latin America,Starter,Partner Referral,10013.81,120165.72,120,2.44,220.74,28
